@@ -23,16 +23,17 @@ OUTPUT_PATH = "/output/entry.txt"
 # 1. On-subject: "sunscreen" and "vampire" are both named outright, and
 #    the whole line is a sales pitch for the sunscreen.
 # 2. Funnier: the laugh is the sharp reversal — walking her down the
-#    aisle vs. bursting into flames in the parking lot.
+#    aisle vs. ending up a small fire in the parking lot.
 # 3. More convincing: the stakes are a once-in-a-lifetime family moment,
 #    so by the end he would actually buy it to be there.
 # 4. More original: a daytime wedding, not the standard coffin, mirror
 #    or garlic joke — a specific event he currently cannot attend.
 # 5. Tighter craft: one clean flip, every word earning its place.
-#    Revised from the first draft ("One coat" with no product named):
-#    naming "sunscreen" and "vampire" outright makes the pitch
-#    unmistakable, and "parking lot" keeps the burn vivid and concrete.
-LINE = "Your daughter's wedding is at noon, vampire. One coat of sunscreen and you can walk her down the aisle instead of bursting into flames in the parking lot."
+#    Revised from v1 (154 chars): "bursting into flames" was the most
+#    predictable vampire-in-the-sun phrase, so the burn is now the
+#    deadpan "a small fire in the parking lot", and "you can walk"
+#    tightened to "you walk" for a single-breath read.
+LINE = "Your daughter's wedding is at noon, vampire. One coat of sunscreen and you walk her down the aisle — otherwise you're a small fire in the parking lot."
 
 if not 1 <= len(LINE.strip()) <= MAX_CHARS:
     raise ValueError("LINE must be 1-199 characters")
